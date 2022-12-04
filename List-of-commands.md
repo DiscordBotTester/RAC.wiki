@@ -12,6 +12,14 @@ pretty self explanatory, shows their last online date using discord timestamps a
 
 checks the user's rap, if their inventory is set to public.
 
-### check_place
+### /check_place
 
 gives some useful information regarding a game, like its universe id which is crucial for some games.
+
+### /invite
+
+self explanatory
+
+### /purchase (only available on free bot)
+
+also self explanatory, sends you an invite to my server, which will allow you to buy the bot.
